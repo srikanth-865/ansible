@@ -3,13 +3,9 @@
   connection: local
   become: true
   tasks:
-   - name: installing packages
-     package:
-      name: "{{ item.name }}"
-      state: "{{item.state}}"
-     loop:
-        - { name: "mysql" , state: "present" }  #map data stored multipe values
-        - { name: "git" , state: "absent"}
-        - { name: "nginx", state: "present"}
+   - name: user creation
+     command: id roboshop
+     register: output
+     
       
    
