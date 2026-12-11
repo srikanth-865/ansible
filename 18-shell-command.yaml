@@ -3,7 +3,7 @@
   connection: local
   tasks:
   - name: printing the shell command 
-    command: cat /etc/passwd | grep root
+    shell: cat /etc/passwd | grep root
     register: user_output #it used to store the output 
   - debug:
        msg: "{{ user_output }}"
