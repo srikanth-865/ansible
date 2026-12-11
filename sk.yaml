@@ -14,6 +14,7 @@
      when: output.rc != 0
      command: useradd roboshop
      register: user_creation
+   - name: printing user adding
      debug:
       msg: "{{ user_creation }}"
       
