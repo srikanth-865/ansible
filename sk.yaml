@@ -2,6 +2,13 @@
   hosts: local
   connection: local
   tasks:
-   - name: printing variables
+   - name: conditions
+     vars:
+      age: 18
      debug:
-       msg: "my name is {{ name }} and age is {{ age }}"
+      msg: "elgigible for vote "
+     when: age > 22
+     when: age < 22
+     debug:
+      msg: "Not elgigible for vote "
+   
