@@ -1,14 +1,14 @@
 - name: starting
   hosts: local
   connection: local
+  vars: 16
   tasks:
-   - name: conditions
-     vars:
-      age: 18
+   - name: prinitng vote eligible
      debug:
       msg: "elgigible for vote "
-     when: age > 22
-     when: age < 22
+     when: age > 18
+   - name:  checking  its 
+     when: age < 18
      debug:
       msg: "Not elgigible for vote "
    
