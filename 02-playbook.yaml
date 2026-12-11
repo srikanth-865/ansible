@@ -2,4 +2,5 @@
   hosts: local
   connections: local
   tasks:
-   debug:
+   - name: for debugging
+     debug:
