@@ -5,10 +5,11 @@
   tasks:
    - name: installing packages
      package:
-      name: "{{ item }}"
+      name: "{{ item.name }}"
       state: present
      loop:
-      - srikanth
-      - siddhu
+        - { name: "mysql" , state: "present" }  #map data stored multipe values
+        - { name: "git" , state: "absent"}
+        - { name: "mongodb", state: "present"}
       
    
