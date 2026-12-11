@@ -1,16 +1,11 @@
 - name: starting
   hosts: local
   connection: local
-  vars:
-   age: 16
-   eligible: 18
   tasks:
-   - name: prinitng vote eligible
+   - name: printing
      debug:
-      msg: "elgigible for vote "
-     when: age  >=  eligible
-   - name:  checking  its 
-     when: age < eligible
-     debug:
-      msg: "Not elgigible for vote "
+      msg: " names are {{ item }}"
+  loop:
+   - srikanth
+   - karthik 
    
