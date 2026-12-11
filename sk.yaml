@@ -1,15 +1,9 @@
 - name: Nginx package downloading
   hosts: local
   connection: local
-  vars:
-   name: srikanth
-   age: "26"
   vars_files:
   - course.yaml  
   tasks:
    - name: printing variables
-     vars:
-      name: "sreedhar"
-      age: "8"
      debug:
        msg: "my name is {{ name }} and age is {{ age }}"

@@ -6,4 +6,4 @@
     debug:
       msg: "hello {{ name }}"  
 
-      # we runansible-playbook -e name ="srikanth"  09-varsyaml
+      # we run in terminal as ansible-playbook -i inventory.ini  09-vars.yaml -e name="srikanth"

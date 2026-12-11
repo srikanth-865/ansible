@@ -7,11 +7,12 @@
      msg: "myself srikanth learning {{course}} with trainer {{trainer}} hours is in{{time}}"
   
   # if we run variables by taking inventory.ini file so we run command in terminal as
+
   #ansible-playbook -i inventory 08-vars.yaml
 
 
 
-# if i want acces by groupvars dircettory files the file name and inventory hosts name should be same'?
+# if i want acces by groupvars directory files the file name and inventory hosts name should be same
 
 # Yes, exactly! ✅ That's the rule.
 
