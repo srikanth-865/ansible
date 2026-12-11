@@ -1,7 +1,7 @@
 - name: install and start nginx
-  hosts: frontend
+  hosts: frontend 
   become: yes 
-  tasks:  # task having one2 list of task so we give -
+  tasks:  # task having 2 lists of task so we give -
   - name: install nginx  # its 1 list of task 
     ansible.builtin.package: # package also works
       name: nginx

@@ -1,8 +1,8 @@
 - name: Demo on variables
   hosts: localhost
   connection: local
-  vars: # we are giving right side so ansible consider its vars related information 
-    course: "Devops"
+  vars:  #it a parent of these child labels
+    course: "Devops" #it a child labels present inside of Vars
     time: 2
     trainer: "shiva"
   tasks:
