@@ -1,8 +1,6 @@
 - name: starting
   hosts: local
   connection: local
-  vars_files:
-  - course.yaml  
   tasks:
    - name: printing variables
      debug:
