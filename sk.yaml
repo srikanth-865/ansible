@@ -2,14 +2,15 @@
   hosts: local
   connection: local
   vars:
-   year: 16
+   age: 16
+   eligible: 18
   tasks:
    - name: prinitng vote eligible
      debug:
       msg: "elgigible for vote "
-     when: age > year
+     when: {{ eligible }} > {{year}}
    - name:  checking  its 
-     when: age < year
+     when: {{ eligible }} < {{year}}
      debug:
       msg: "Not elgigible for vote "
    
