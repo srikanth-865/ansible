@@ -1,7 +1,10 @@
 - name: ping the server
-  hosts: local
+  hosts: local  
   connection: local
   tasks:
    - name: cheching the connectivity ping localhost
      ping:   
   
+
+  #if we use inventory file in commandline to working use  hosts: local
+  #without inventory file we use hosts: localhost 
