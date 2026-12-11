@@ -6,9 +6,16 @@
    - name: user creation
      command: id roboshop
      register: output
+     ignore_errors: true 
    - name: print user
      debug:
        msg: "{{ output }}"
+   - name: user creation
+     when: rc! = 0
+     command: useradd roboshop
+     register: user_creation
+     debug:
+      msg: "{{ user_creation }}"
       
       
    
