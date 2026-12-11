@@ -7,7 +7,7 @@
      command: id roboshop
      register: output
      debug:
-      msg: "{{ output }}"
-      ignore_errors: true 
+        msg: "{{ output }}"
+     ignore_errors: true 
       
    
