@@ -6,8 +6,9 @@
    - name: user creation
      command: id roboshop
      register: output
-      debug:
-       - msg: "{{ output }}"
+   - name: print user
+     debug:
+       msg: "{{ output }}"
       
       
    
