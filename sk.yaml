@@ -6,7 +6,7 @@
    - name: installing packages
      package:
       name: "{{ item.name }}"
-      state: present
+      state: "{{item.state}}"
      loop:
         - { name: "mysql" , state: "present" }  #map data stored multipe values
         - { name: "git" , state: "absent"}
