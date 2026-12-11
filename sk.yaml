@@ -5,11 +5,10 @@
   tasks:
    - name: installing packages
      package:
-      name: "{{ item }}"
+      name: {{ item }}
       state: present
      loop:
-      - mysql
-      - redis
-      - git
+      - srikanth
+      - siddhu
       
    
