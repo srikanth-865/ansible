@@ -6,7 +6,7 @@
     time: 2
     trainer: "shiva"
   tasks:
-  - vars:
+  - vars:  # Task level  variables
      course: "Devsecops with aiops"  ## for this ansible is try to get task level variables only
     debug:
      msg: "myself srikanth learning {{course}} with trainer {{trainer}} hours is in{{time}}"
