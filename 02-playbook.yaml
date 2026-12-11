@@ -1,7 +1,7 @@
 - name: Demo on debug
   hosts: local
-  connections: local
+  connection: local
   tasks:
    - name: for debugging
      debug:
-      msg: "Hello"
+   
