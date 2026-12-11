@@ -8,9 +8,9 @@
    - name: prinitng vote eligible
      debug:
       msg: "elgigible for vote "
-     when: eligible  > year
+     when: age  >=  eligible
    - name:  checking  its 
-     when: eligible < year
+     when: age < eligible
      debug:
       msg: "Not elgigible for vote "
    
