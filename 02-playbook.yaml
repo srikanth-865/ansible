@@ -4,4 +4,4 @@
   tasks:
    - name: for debugging
      debug:
-   
+      msg: "Hello Ansible"
