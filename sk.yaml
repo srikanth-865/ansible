@@ -6,5 +6,8 @@
    age: "26"
   tasks:
    - name: printing variables
+     vars:
+      name: "sreedhar"
+      age: "8"
      debug:
        msg: "my name is {{ name }} and age is {{ age }}"
