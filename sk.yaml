@@ -1,0 +1,8 @@
+- name: Nginx package downloading
+  hosts: local
+  connection: local
+  tasks:
+   - name: Installing nginx
+     package: 
+      name: nginx
+      state: present
