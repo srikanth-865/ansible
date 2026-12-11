@@ -1,6 +1,6 @@
 - name: ping the server
-  hosts: localhost
-  connection: localhost
+  hosts: local
+  connection: local
   tasks:
    - name: cheching the connectivity ping localhost
      ping:   
