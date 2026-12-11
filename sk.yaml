@@ -1,6 +1,7 @@
 - name: Nginx package downloading
   hosts: local
   connection: local
+  become: yes
   tasks:
    - name: Installing nginx
      package: 
