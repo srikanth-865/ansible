@@ -8,5 +8,6 @@
      register: output
      debug:
       msg: "{{ output }}"
+      ignore_errors: true 
       
    
