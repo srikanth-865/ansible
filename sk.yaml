@@ -1,11 +1,15 @@
 - name: starting
   hosts: local
   connection: local
+  become: true
   tasks:
-   - name: printing
-     debug:
-      msg: " names are {{ item }}"
+   - name: installing packages
+     package:
+      name: {{ item }}
+      state: present
      loop:
-      - srikanth
-      - karthik 
+      - mysql
+      - redis
+      - git
+      
    
