@@ -10,6 +10,6 @@
      loop:
         - { name: "mysql" , state: "present" }  #map data stored multipe values
         - { name: "git" , state: "absent"}
-        - { name: "mongodb", state: "present"}
+        - { name: "nginx", state: "present"}
       
    
